@@ -1,0 +1,14 @@
+PASSOU  Descoberta automática
+PASSOU  Pareamento: código igual nos dois lados
+PASSOU  Vídeo no tamanho da tela virtual  [1920×1080]
+PASSOU  Rede boa  [29 fps, 16.6 Mbps (alvo 16.5), perda 0.0%, ida e volta 3 ms, latência 19 ms]
+PASSOU  O teste exige da rede de verdade  [19.6 Mbps]
+PASSOU  Cores chegam certas (vermelho, verde, azul)
+INFO    imagem recebida: /private/tmp/claude-501/s/846755191729/scratchpad/recebido-fullHD.png
+PASSOU  Tela parada quase não usa a rede  [0.00 Mbps]
+PASSOU  Perda de 8%: continua e reduz o bitrate  [29 fps, 8.0 Mbps (alvo 6.4), perda 8.1%, ida e volta 2 ms, latência 46 ms]
+PASSOU  Bitrate caiu com a perda  [2.0 Mbps]
+PASSOU  Rede muda por 2 s: a imagem volta sozinha
+PASSOU  Desconectar avisa os dois lados
+PASSOU  Reconexão não pede código de novo
+RESULTADO: tudo passou

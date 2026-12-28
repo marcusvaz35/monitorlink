@@ -1,0 +1,15 @@
+PASSOU  Perda de 0%: quadros íntegros e em ordem  [300 de 300, 2 keyframes, pior espera 9 ms]
+PASSOU  Perda de 5%: quadros íntegros e em ordem  [300 de 300, 2 keyframes, pior espera 102 ms]
+PASSOU  Perda de 15%: quadros íntegros e em ordem  [299 de 300, 2 keyframes, pior espera 239 ms]
+PASSOU  Perda de 30%: quadros íntegros e em ordem  [300 de 300, 2 keyframes, pior espera 384 ms]
+PASSOU  Rede muda por 1,5 s: volta sozinha por keyframe  [253 de 300, 8 keyframes]
+PASSOU  Pacote cabe no limite e abre
+PASSOU  Qualquer byte alterado é recusado
+PASSOU  Outra sessão, outra chave e truncado são recusados
+PASSOU  Primeira vez: mesmo código de 6 dígitos nos dois
+PASSOU  Chaves cruzadas batem e são diferentes por direção
+PASSOU  Depois: conecta sem código e com chaves novas
+PASSOU  Arquivo de pareamento só o usuário lê  [600]
+PASSOU  Mac com segredo errado é recusado
+PASSOU  Bitrate desce com perda e volta a subir  [2.0 → 25.0 Mbps]
+RESULTADO: tudo passou

@@ -1,0 +1,18 @@
+Modelo: iMac13,2
+Processador: Intel(R) Core(TM) i5-3470 CPU @ 3.20GHz
+macOS: Versão 10.15.7 (Compilação 19H2026)
+Memória: 16 GB
+Wi-Fi: 5 GHz, canal 149, 54 Mbps, sinal -68 dBm
+H.264 1920×1080, por hardware: sim
+   máximo 1127 quadros/s; por quadro: mediana 1.2 ms, 95% até 1.4 ms; falhas: 0
+H.264 2560×1440, por hardware: sim
+   máximo 631 quadros/s; por quadro: mediana 1.8 ms, 95% até 2.1 ms; falhas: 0
+Placas: NVIDIA GeForce GTX 675MX
+Metal: NVIDIA GeForce GTX 675MX, família mac1
+   desenho em 2560×1440: 1.7 ms por quadro; imagem correta
+Fim das medições locais
+Ida e volta na rede: mediana 13.1 ms, 95% até 40.3 ms, pior 48.7 ms
+UDP  25 Mbps: enviado 25.0, recebido 16.2 Mbps, perda 9.32%, fora de ordem 0, maior pausa 349 ms
+UDP  40 Mbps: enviado 40.0, recebido 9.6 Mbps, perda 61.39%, fora de ordem 0, maior pausa 774 ms
+UDP  60 Mbps: enviado 59.3, recebido 14.7 Mbps, perda 71.17%, fora de ordem 6, maior pausa 110 ms
+UDP 100 Mbps: enviado 99.9, recebido 10.4 Mbps, perda 77.64%, fora de ordem 0, maior pausa 2713 ms

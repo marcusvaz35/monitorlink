@@ -1,0 +1,49 @@
+PASSOU  Descoberta automática
+INFO    código: 728993 (confirme no Receiver)
+INFO    26 fps   14.9/12.8 Mbps  perda  0.0%  ida e volta   35 ms  latência   51 ms
+INFO    30 fps   12.7/13.6 Mbps  perda  0.0%  ida e volta    4 ms  latência   14 ms
+INFO    28 fps   14.1/14.5 Mbps  perda  0.0%  ida e volta    1 ms  latência   18 ms
+INFO    32 fps   14.8/15.4 Mbps  perda  0.0%  ida e volta    1 ms  latência   15 ms
+INFO    28 fps   18.0/16.4 Mbps  perda  0.0%  ida e volta    1 ms  latência   25 ms
+INFO    30 fps   16.8/17.4 Mbps  perda  0.0%  ida e volta    1 ms  latência   19 ms
+INFO    30 fps   17.7/18.5 Mbps  perda  0.0%  ida e volta    1 ms  latência   13 ms
+INFO    24 fps   18.6/19.6 Mbps  perda  0.0%  ida e volta    1 ms  latência   21 ms
+INFO    30 fps   20.2/20.8 Mbps  perda  0.0%  ida e volta    1 ms  latência   14 ms
+INFO    32 fps   19.9/22.1 Mbps  perda  0.0%  ida e volta    1 ms  latência   19 ms
+INFO    22 fps   22.9/23.4 Mbps  perda  0.0%  ida e volta    1 ms  latência   17 ms
+INFO    30 fps   24.9/24.7 Mbps  perda  0.0%  ida e volta    1 ms  latência   22 ms
+INFO    30 fps   24.7/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   27 ms
+INFO    32 fps   24.8/25.0 Mbps  perda  0.0%  ida e volta    8 ms  latência   26 ms
+INFO    28 fps   25.0/25.0 Mbps  perda  0.0%  ida e volta   10 ms  latência   30 ms
+INFO    24 fps   27.2/25.0 Mbps  perda  0.0%  ida e volta    9 ms  latência   36 ms
+INFO    30 fps   26.4/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   22 ms
+INFO    30 fps   26.0/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   28 ms
+INFO    24 fps   26.0/25.0 Mbps  perda  0.0%  ida e volta    2 ms  latência   22 ms
+INFO    30 fps   26.4/25.0 Mbps  perda  0.0%  ida e volta    4 ms  latência   22 ms
+INFO    30 fps   26.1/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   20 ms
+INFO    30 fps   25.5/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   24 ms
+INFO    30 fps   26.2/25.0 Mbps  perda  0.0%  ida e volta    4 ms  latência   24 ms
+INFO    28 fps   25.7/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   23 ms
+INFO    30 fps   26.4/25.0 Mbps  perda  0.0%  ida e volta    5 ms  latência   23 ms
+INFO    32 fps   25.5/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   27 ms
+INFO    24 fps   25.7/25.0 Mbps  perda  0.0%  ida e volta    4 ms  latência   17 ms
+INFO    32 fps   26.7/25.0 Mbps  perda  0.0%  ida e volta    4 ms  latência   24 ms
+INFO    28 fps   26.4/25.0 Mbps  perda  0.0%  ida e volta    4 ms  latência   17 ms
+INFO    30 fps   26.5/25.0 Mbps  perda  0.0%  ida e volta    7 ms  latência   25 ms
+INFO    30 fps   25.8/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   29 ms
+INFO    22 fps   25.8/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   27 ms
+INFO    30 fps   25.4/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   27 ms
+INFO    30 fps   26.8/25.0 Mbps  perda  0.0%  ida e volta    6 ms  latência   25 ms
+INFO    24 fps   26.4/25.0 Mbps  perda  0.0%  ida e volta    5 ms  latência   25 ms
+INFO    30 fps   25.9/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   21 ms
+INFO    30 fps   27.0/25.0 Mbps  perda  0.0%  ida e volta    2 ms  latência   27 ms
+INFO    30 fps   26.3/25.0 Mbps  perda  0.0%  ida e volta    2 ms  latência   18 ms
+INFO    30 fps   24.5/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   18 ms
+INFO    30 fps   25.0/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   26 ms
+INFO    30 fps   24.7/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   28 ms
+INFO    30 fps   24.6/25.0 Mbps  perda  0.0%  ida e volta    2 ms  latência   24 ms
+INFO    30 fps   25.5/25.0 Mbps  perda  0.0%  ida e volta    4 ms  latência   21 ms
+INFO    30 fps   25.8/25.0 Mbps  perda  0.0%  ida e volta    5 ms  latência   23 ms
+INFO    30 fps   26.4/25.0 Mbps  perda  0.0%  ida e volta    3 ms  latência   24 ms
+PASSOU  Média  [29 fps, 23.9 Mbps (alvo 23.2), perda 0.0%, ida e volta 4 ms, latência 22 ms]
+RESULTADO: tudo passou

@@ -1,0 +1,14 @@
+PASSOU  Descoberta automática
+PASSOU  Pareamento: código igual nos dois lados
+PASSOU  Vídeo no tamanho da tela virtual  [2560×1440]
+PASSOU  Rede boa  [29 fps, 14.6 Mbps (alvo 14.7), perda 0.0%, ida e volta 7 ms, latência 21 ms]
+PASSOU  O teste exige da rede de verdade  [17.4 Mbps]
+PASSOU  Cores chegam certas (vermelho, verde, azul)
+INFO    imagem recebida: /private/tmp/claude-501/s/846755191729/scratchpad/recebido-quadHD.png
+PASSOU  Tela parada quase não usa a rede  [0.00 Mbps]
+PASSOU  Perda de 8%: continua e reduz o bitrate  [29 fps, 7.3 Mbps (alvo 6.2), perda 7.8%, ida e volta 3 ms, latência 39 ms]
+PASSOU  Bitrate caiu com a perda  [5.0 Mbps]
+PASSOU  Rede muda por 2 s: a imagem volta sozinha
+PASSOU  Desconectar avisa os dois lados
+PASSOU  Reconexão não pede código de novo
+RESULTADO: tudo passou

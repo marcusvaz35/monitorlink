@@ -1,0 +1,6 @@
+.build/
+.DS_Store
+._*
+*.app
+dist/
+Documentation/evidencias/etapa2-tela-virtual.png

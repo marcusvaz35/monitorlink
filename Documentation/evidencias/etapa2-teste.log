@@ -1,0 +1,15 @@
+PASSOU  API de monitor virtual disponível
+PASSOU  Monitor 1920x1080 criado  [id 5, 60.0 Hz]
+PASSOU  É uma tela nova
+PASSOU  Não é espelhamento
+PASSOU  Área própria, sem sobrepor outras telas  [(1710.0, 0.0, 1920.0, 1080.0)]
+PASSOU  Apps enxergam a tela (NSScreen)  [MonitorLink]
+PASSOU  Informações do Sistema lista a tela
+PASSOU  Janela aparece só na tela virtual
+INFO    captura da tela 2: /private/tmp/claude-501/s/846755191729/scratchpad/tela-virtual.png
+PASSOU  Troca para 2560x1440
+PASSOU  Gerenciador acompanha a troca de resolução
+PASSOU  Tela some ao desligar, mesmo após trocar de modo
+PASSOU  Liga e desliga 3 vezes seguidas  [3/3, off]
+PASSOU  Telas voltam ao estado inicial
+RESULTADO: tudo passou
